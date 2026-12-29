@@ -2,6 +2,7 @@ using Fi.Pentode.Registry.Lib;
 
 namespace Fi.Pentode.Mocked.Registry.Tests;
 
+[Collection("MockedRegistry")]
 public class EmptyMockedRegistryKeyReadonlyTests
 {
     private readonly MockedRegistryKey emptyLocalMachine;
